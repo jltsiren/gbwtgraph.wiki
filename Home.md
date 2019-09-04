@@ -8,7 +8,7 @@
 
 ## Public interface
 
-Everything is in namespace `gbwtgraph`.
+Everything is in namespace `gbwtgraph`. Use linker option `-lgbwtgraph` to link against the GBWTGraph library.
 
 * [gbwtgraph.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/gbwtgraph.h): GBWTGraph interface
   * Includes [utils.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/utils.h)
