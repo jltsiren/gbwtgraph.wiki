@@ -11,6 +11,8 @@
 
 Everything is in namespace `gbwtgraph`. Use linker option `-lgbwtgraph` to link against the GBWTGraph library.
 
+* [gfa.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/gfa.h): Construction from GFA
+  * Includes [utils.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/utils.h)
 * [gbwtgraph.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/gbwtgraph.h): GBWTGraph interface
   * Includes [utils.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/utils.h)
 * [minimizer.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/minimizer.h): Minimizer index interface
