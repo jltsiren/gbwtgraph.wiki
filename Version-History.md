@@ -1,0 +1,27 @@
+## Current version
+
+* ...
+
+## Releases
+
+### v0.1 (2019-09-06)
+
+* The first standalone release of GBWTGraph. 
+* `handlegraph::HandleGraph` and `handlegraph::SerializableHandleGraph` interfaces.
+* A version of `follow_edges()` that only follows paths supported by the haplotypes.
+* Direct access to the internal sequence representation.
+* Graph construction from GFA 1.0 with no overlaps/containments and integer segment identifiers.
+* Minimizer index construction from the haplotypes.
+* Requires GBWT v1.0.
+
+## Future work
+
+### General
+
+* Merging graphs (over the same chromosome / multiple chromosomes).
+
+### GFA
+
+* Mapping arbitrary segment names to node identifiers.
+* Parsing path names and storing them in GBWT metadata.
+* GBWT construction parameters in `gfa2gbwt`.
