@@ -5,7 +5,7 @@
 * GBWTGraph
 * Construction from GFA
 * Minimizer index
-* Version history
+* [[Version history|Version History]]
 
 ## Public interface
 
