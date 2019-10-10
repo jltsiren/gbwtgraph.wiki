@@ -1,6 +1,7 @@
 ## Current version
 
 * An option to use 128-bit keys in the minimizer index, supporting up to 63 bp minimizers.
+* GBWT construction from a greedy path cover of an arbitrary graph.
 
 ## Releases
 
