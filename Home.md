@@ -26,7 +26,7 @@ Everything is in namespace `gbwtgraph`. Use linker option `-lgbwtgraph` to link 
   * Includes [gbwtgraph.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/gbwtgraph.h)
   * Includes [minimizer.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/minimizer.h)
 * [path_cover.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/path_cover.h): GBWT construction from a greedy path cover of a graph
-  * Includes [utils.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/utils.h)
+  * Includes [gbwtgraph.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/gbwtgraph.h)
 
 ### Utilities
 
