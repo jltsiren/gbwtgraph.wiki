@@ -1,10 +1,14 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v0.2 (2019-11-08)
+
 * An option to use 128-bit keys in the minimizer index, supporting up to 63 bp minimizers.
 * GBWT construction from a greedy path cover of an arbitrary graph.
 * GBWT construction by sampling local haplotypes by their true frequencies.
-
-## Releases
 
 ### v0.1 (2019-09-06)
 
