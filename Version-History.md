@@ -1,6 +1,7 @@
 ## Current version
 
-* ...
+* Implemented the new `SerializableHandleGraph` interface.
+* Query `MinimizerIndex::count_and_find()` that returns the occurrence count and a pointer to the internal representation of the occurrences.
 
 ## Releases
 
