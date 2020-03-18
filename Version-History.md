@@ -2,7 +2,7 @@
 
 * Implemented the new `SerializableHandleGraph` interface.
 * Query `MinimizerIndex::count_and_find()` that returns the occurrence count and a pointer to the internal representation of the occurrences.
-* Better path coverage for acyclic component by always starting from a head node.
+* Better path cover for acyclic component by always starting from a head node.
 
 ## Releases
 
