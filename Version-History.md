@@ -2,8 +2,10 @@
 
 * Implemented the new `SerializableHandleGraph` interface.
 * Query `MinimizerIndex::count_and_find()` that returns the occurrence count and a pointer to the internal representation of the occurrences.
-* Better path cover for acyclic component by always starting from a head node.
+* Better path cover for acyclic component by always starting from a head node in such components.
 * Avoid querying for nonexistent nodes during construction when the source graph has gaps between node ids.
+* Store 64 bits of payload for each position in the minimizer index.
+* Minimizer index file format v6 (not compatible with the earlier versions).
 
 ## Releases
 
@@ -12,6 +14,7 @@
 * An option to use 128-bit keys in the minimizer index, supporting up to 63 bp minimizers.
 * GBWT construction from a greedy path cover of an arbitrary graph.
 * GBWT construction by sampling local haplotypes by their true frequencies.
+* Minimizer index file format v5 (compatible with v4 from GBWTGraph v0.1).
 
 ### v0.1 (2019-09-06)
 
