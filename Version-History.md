@@ -1,13 +1,17 @@
 ## Current version
 
+* ..
+
+## Releases
+
+### v0.3 (2020-04-14)
+
 * Implemented the new `SerializableHandleGraph` interface.
 * Query `MinimizerIndex::count_and_find()` that returns the occurrence count and a pointer to the internal representation of the occurrences.
 * Better path cover for acyclic component by always starting from a head node in such components.
 * Avoid querying for nonexistent nodes during construction when the source graph has gaps between node ids.
 * Store 64 bits of payload for each position in the minimizer index.
 * Minimizer index file format v6 (not compatible with the earlier versions).
-
-## Releases
 
 ### v0.2 (2019-11-08)
 
