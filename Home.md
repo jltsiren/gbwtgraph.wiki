@@ -32,4 +32,6 @@ Everything is in namespace `gbwtgraph`. Use linker option `-lgbwtgraph` to link 
 
 * [algorithms.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/algorithms.h): Graph algorithms
   * Includes [gbwtgraph.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/gbwtgraph.h)
+* [cached_gbwtgraph.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/cached_gbwtgraph.h): Cached GBWTGraph interface
+  * Includes [gbwtgraph.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/gbwtgraph.h)
 * [utils.h](https://github.com/jltsiren/gbwtgraph/blob/master/include/gbwtgraph/utils.h): Utilities and definitions
