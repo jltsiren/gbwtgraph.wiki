@@ -4,6 +4,7 @@
 * Graph algorithms in `algorithms.h`:
   * `topological_order()`: Find a topological order for all handles in the subgraph induced by a subset of nodes.
 * `GBWTGraph::cached_follow_edges()`: A version of `follow_edges()` using `CachedGBWT`.
+* When sampling local haplotypes, we will revert to the path cover algorithm if there are no haplotypes in the component.
 
 ## Releases
 
