@@ -3,7 +3,9 @@
 * `CachedGBWTGraph`: A `GBWTGraph` overlay that uses the cached interface automatically. Intended for algorithms that repeatedly access the edges in a small subgraph.
 * Graph algorithms in `algorithms.h`:
   * `topological_order()`: Find a topological order for all handles in the subgraph induced by a subset of nodes.
-* `GBWTGraph::cached_follow_edges()`: A version of `follow_edges()` using `CachedGBWT`.
+* New queries:
+  * `GBWTGraph::cached_follow_edges()`: A version of `follow_edges()` using `CachedGBWT`.
+  * `hits_in_subgraph()`: Report minimizer hits in a subgraph induced by a set of nodes.
 * When sampling local haplotypes, we will revert to the path cover algorithm if there are no haplotypes in the component.
 
 ## Releases
