@@ -6,7 +6,9 @@
 * New queries:
   * `GBWTGraph::cached_follow_edges()`: A version of `follow_edges()` using `CachedGBWT`.
   * `hits_in_subgraph()`: Report minimizer hits in a subgraph induced by a set of nodes.
-* When sampling local haplotypes, we will revert to the path cover algorithm if there are no haplotypes in the component.
+* Changes to path cover:
+  * `local_haplotypes()`: Revert to the path cover algorithm if there are no haplotypes in the component.
+  * `augment_gbwt()`: New variant: augment the GBWT with a path cover of missing components.
 
 ## Releases
 
