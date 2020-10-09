@@ -1,6 +1,8 @@
 ## Current version
 
 * `CachedGBWTGraph`: A `GBWTGraph` overlay that uses the cached interface automatically. Intended for algorithms that repeatedly access the edges in a small subgraph.
+* Minimizer index v7 (compatible with v6):
+  * An option to use bounded syncmers instead of minimizers.
 * Graph algorithms in `algorithms.h`:
   * `topological_order()`: Find a topological order for all handles in the subgraph induced by a subset of nodes.
 * New queries:
