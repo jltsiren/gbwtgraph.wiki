@@ -1,5 +1,11 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v0.4 (2020-11-05)
+
 * `CachedGBWTGraph`: A `GBWTGraph` overlay that uses the cached interface automatically. Intended for algorithms that repeatedly access the edges in a small subgraph.
 * Minimizer index v7 (compatible with v6):
   * An option to use bounded syncmers instead of minimizers.
@@ -11,8 +17,6 @@
 * Changes to path cover:
   * `local_haplotypes()`: Revert to the path cover algorithm if there are no haplotypes in the component.
   * `augment_gbwt()`: Augment an existing GBWT with a path cover of missing components.
-
-## Releases
 
 ### v0.3 (2020-04-14)
 
