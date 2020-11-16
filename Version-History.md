@@ -1,6 +1,7 @@
 ## Current version
 
-* ...
+* Multi-pass GFA parsing that validates the input before starting GBWT construction.
+* GFA parsing now creates GBWT metadata by parsing path names.
 
 ## Releases
 
