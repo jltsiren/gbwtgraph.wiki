@@ -1,10 +1,5 @@
 ## Documentation
 
-* Data model
-* File formats
-* GBWTGraph
-* Construction from GFA
-* Minimizer index
 * [[Version history|Version History]]
 
 ## Public interface
