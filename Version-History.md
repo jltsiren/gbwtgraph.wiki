@@ -1,6 +1,6 @@
 ## Current version
 
-* ...
+* Uses the vgteam fork of SDSL.
 
 ## Releases
 
