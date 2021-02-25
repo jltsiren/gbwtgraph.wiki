@@ -4,6 +4,8 @@
   * For CMake builds, use the same SDSL as GBWT.
 * When a GFA file contains both P-lines and W-lines, use the P-lines as reference paths.
   * Reference paths have sample name `_gbwt_ref` and the path name as contig name.
+* Preliminary `SegmentHandleGraph` interface for `GBWTGraph` and `CachedGBWTGraph`.
+  * If node-to-segment translation is included in the graph, each handle maps to a (segment name, starting offset) pair.
 
 ## Releases
 
