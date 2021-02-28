@@ -6,6 +6,10 @@
   * Reference paths have sample name `_gbwt_ref` and the path name as contig name.
 * Preliminary `SegmentHandleGraph` interface for `GBWTGraph` and `CachedGBWTGraph`.
   * If node-to-segment translation is included in the graph, each handle maps to a (segment name, starting offset) pair.
+  * Each node also maps to a (segment name, node id range) pair.
+* Compressed GBWTGraph file format for GFA storage.
+  * Both GBWT and GBWTGraph in the same file. GBWTGraph typically compresses to ~20% of the original space.
+  * `gfa2gbwt` can output plain and compressed formats and convert between the two.
 
 ## Releases
 
@@ -67,6 +71,4 @@
 
 ### GFA
 
-* Mapping arbitrary segment names to node identifiers.
-* Parsing path names and storing them in GBWT metadata.
 * GBWT construction parameters in `gfa2gbwt`.
