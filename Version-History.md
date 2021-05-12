@@ -1,6 +1,9 @@
 ## Current version
 
-* ...
+* Serialization using [simple-sds structures](https://github.com/jltsiren/simple-sds/blob/main/SERIALIZATION.md).
+  * Replaces the compressed file format (old compressed graphs cannot be read anymore).
+* Serialization and loading use exceptions to handle failures.
+* Requires version 2.3 of the vgteam fork of SDSL and a GBWT version supporting simple-sds serialization.
 
 ## Releases
 
