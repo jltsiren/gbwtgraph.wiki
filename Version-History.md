@@ -4,6 +4,7 @@
   * Replaces the compressed file format (old compressed graphs cannot be read anymore).
 * Serialization and loading use exceptions to handle failures.
 * Requires version 2.3 of the vgteam fork of SDSL and a GBWT version supporting simple-sds serialization.
+* `gfa2gbwt` outputs the compressed simple-sds `.gbz` format by default.
 
 ## Releases
 
