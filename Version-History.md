@@ -1,7 +1,9 @@
 ## Current version
 
-* Serialization using [simple-sds structures](https://github.com/jltsiren/simple-sds/blob/main/SERIALIZATION.md).
-  * Replaces the compressed file format (old compressed graphs cannot be read anymore).
+* File format version 3:
+  * Optional serialization using [simple-sds structures](https://github.com/jltsiren/simple-sds/blob/main/SERIALIZATION.md).
+  * Simple-SDS format replaces the compressed file format (old compressed graphs cannot be read anymore).
+  * SDSL file format is compatible with versions 1-2.
 * Serialization and loading use exceptions to handle failures.
 * Requires version 2.3 of the vgteam fork of SDSL and a GBWT version supporting simple-sds serialization.
 * `gfa2gbwt` outputs the compressed simple-sds `.gbz` format by default.
