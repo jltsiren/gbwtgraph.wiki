@@ -1,5 +1,8 @@
 ## Current version
 
+* GBZ format for space-efficient storage of GFA with many paths.
+  * Wrapper for GBWT and GBWTGraph serialized using the simple-sds format.
+  * Better defined semantics.
 * File format version 3:
   * Optional serialization using [simple-sds structures](https://github.com/jltsiren/simple-sds/blob/main/SERIALIZATION.md).
   * Simple-SDS format replaces the compressed file format (old compressed graphs cannot be read anymore).
