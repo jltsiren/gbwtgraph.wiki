@@ -86,10 +86,4 @@
 
 ## Future work
 
-### General
-
 * Merging graphs (over the same chromosome / multiple chromosomes).
-
-### GFA
-
-* GBWT construction parameters in `gfa2gbwt`.
