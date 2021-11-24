@@ -1,6 +1,8 @@
 ## Current version
 
-* ...
+* `GBWTGraph` now supports the `PathHandleGraph` interface.
+  * Reference paths corresponding to sample name `_gbwt_ref` are reported as named paths.
+  * `CachedGBWTGraph` is only a `HandleGraph`.
 
 ## Releases
 
