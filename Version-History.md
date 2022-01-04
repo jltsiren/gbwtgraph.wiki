@@ -1,7 +1,8 @@
 ## Current version
 
-* `GBWTGraph` now supports the `PathHandleGraph` interface.
-  * Reference paths corresponding to sample name `_gbwt_ref` are reported as named paths.
+* `GBWTGraph` implements more libhandlegraph interfaces:
+  * `PathHandleGraph`: Reference paths corresponding to sample name `_gbwt_ref` are reported as named paths.
+  * `NamedNodeBackTranslation`: Node chopping + node id / segment name translation for GFA.
   * `CachedGBWTGraph` is only a `HandleGraph`.
 
 ## Releases
