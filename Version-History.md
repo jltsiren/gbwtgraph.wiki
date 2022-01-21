@@ -1,5 +1,11 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v0.8 (2022-01-21)
+
 * `GBWTGraph` implements more libhandlegraph interfaces:
   * `PathHandleGraph`: Reference paths corresponding to sample name `_gbwt_ref` are reported as named paths.
   * `NamedNodeBackTranslation`: Node chopping + node id / segment name translation for GFA.
@@ -7,8 +13,6 @@
 * Multithreaded GFA (de)compression in `gfa2gbwt` and with `gfa_to_gbwt()` / `gbwt_to_gfa()`.
   * Faster and more memory-efficient compression, faster decompression.
   * Path order in the GBWT and in the decompressed GFA file is different from the old algorithms.
-
-## Releases
 
 ### v0.7 (2021-11-19)
 
