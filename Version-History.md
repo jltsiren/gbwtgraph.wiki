@@ -12,7 +12,7 @@
   * `CachedGBWTGraph` is only a `HandleGraph`.
 * Multithreaded GFA (de)compression in `gfa2gbwt` and with `gfa_to_gbwt()` / `gbwt_to_gfa()`.
   * Faster and more memory-efficient compression, faster decompression.
-  * Path order in the GBWT and in the decompressed GFA file is different from the old algorithms.
+  * Path order in the GBWT and path/edge order in the decompressed GFA file is different from the old algorithms.
 
 ### v0.7 (2021-11-19)
 
