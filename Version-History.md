@@ -1,6 +1,6 @@
 ## Current version
 
-* ...
+* Faster GFA decompression in some degenerate cases by caching large GBWT records.
 
 ## Releases
 
