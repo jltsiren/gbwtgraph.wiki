@@ -1,8 +1,12 @@
 ## Current version
 
-* Faster GFA decompression in some degenerate cases by caching large GBWT records.
+* ...
 
 ## Releases
+
+### v0.8.1 (2022-02-17)
+
+* Faster GFA decompression in some degenerate cases by caching large GBWT records.
 
 ### v0.8 (2022-01-21)
 
