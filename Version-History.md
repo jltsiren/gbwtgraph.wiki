@@ -1,7 +1,9 @@
 ## Current version
 
 * Terminology change: reference paths are now named paths.
-* `gbwt_to_gfa()` outputs GFA 1.1 instead of GFA 1.0.
+* GFA compression/decompression changes:
+  * The output is GFA 1.1 instead of GFA 1.0.
+  * Preset `--pan-sn` for parsing path names in the [PanSN](https://github.com/pangenome/PanSN-spec) format.
 * `GBWTGraph` implements the `PathMetadata` interface from libhandlegraph.
   * Named paths are exposed as generic paths, while other paths are exposed as haplotype paths.
 * Construction from `HandleGraph` takes an optional `NamedNodeBackTranslation` for building the node-to-segment translation.
