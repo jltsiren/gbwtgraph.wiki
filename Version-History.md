@@ -3,7 +3,8 @@
 * Terminology change: reference paths are now named paths.
 * GFA compression/decompression changes:
   * The output is GFA 1.1 instead of GFA 1.0.
-  * Preset `--pan-sn` for parsing path names in the [PanSN](https://github.com/pangenome/PanSN-spec) format.
+  * Preset `--pan-sn` for parsing path names and extracting paths in the [PanSN](https://github.com/pangenome/PanSN-spec) format.
+  * `--ref-only` mode that extracts only graph topology and named paths as P-lines.
 * `GBWTGraph` implements the `PathMetadata` interface from libhandlegraph.
   * Named paths are exposed as generic paths, while other paths are exposed as haplotype paths.
   * `PathHandleGraph` interface exposes handles for named paths, while `PathMetadata` exposes them for named paths and haplotype paths.
