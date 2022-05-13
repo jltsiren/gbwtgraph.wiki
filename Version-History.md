@@ -1,5 +1,11 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v0.9 (2022-05-13)
+
 * Terminology change consistent with libhandlegraph senses:
   * Old reference paths are now generic (named) paths.
   * Some samples may be interpreted as reference paths.
@@ -16,8 +22,6 @@
   * Haplotype paths are not exposed through the `PathHandleGraph` interface.
 * Construction from `HandleGraph` takes an optional `NamedNodeBackTranslation` for building the node-to-segment translation.
 * Path cover / subsampled GBWTs now include (a selected subset of) paths from the original graph as generic paths.
-
-## Releases
 
 ### v0.8.1 (2022-02-17)
 
