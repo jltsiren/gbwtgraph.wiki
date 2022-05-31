@@ -1,6 +1,6 @@
 ## Current version
 
-* ...
+* Faster copying / moving / swapping of GBZ objects.
 
 ## Releases
 
