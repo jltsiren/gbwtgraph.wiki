@@ -1,6 +1,8 @@
 ## Current version
 
 * Faster copying / moving / swapping of GBZ objects.
+* GFA compression/decompression changes:
+  * L-line overlap is now written as `0M` instead of `*`.
 
 ## Releases
 
