@@ -3,6 +3,9 @@
 * Faster copying / moving / swapping of GBZ objects.
 * GFA compression/decompression changes:
   * L-line overlap is now written as `0M` instead of `*`.
+* Minimizer index version 8:
+  * Payload is now 128 bits per hit.
+  * Not compatible with earlier versions.
 
 ## Releases
 
