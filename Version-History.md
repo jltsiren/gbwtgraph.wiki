@@ -6,6 +6,8 @@
 * Minimizer index version 8:
   * Payload is now 128 bits per hit.
   * Not compatible with earlier versions.
+* New algorithms:
+  * `gbwt_construction_jobs()`: Partition a graph into sets of components for parallel GBWT construction.
 
 ## Releases
 
