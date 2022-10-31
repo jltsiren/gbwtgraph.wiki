@@ -8,6 +8,7 @@
   * Not compatible with earlier versions.
 * New algorithms:
   * `gbwt_construction_jobs()`: Partition a graph into sets of components for parallel GBWT construction.
+  * `partition_chains()`: Partition top-level chains in a snarl decomposition between GBWT construction jobs.
 
 ## Releases
 
