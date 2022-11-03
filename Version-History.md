@@ -6,6 +6,8 @@
 * Minimizer index version 8:
   * Payload is now 128 bits per hit.
   * Not compatible with earlier versions.
+* New graph operations:
+  * `subgraph()`: Return a subgraph based on the given GBWT index (faster than using a constructor).
 * New algorithms:
   * `gbwt_construction_jobs()`: Partition a graph into sets of components for parallel GBWT construction.
   * `partition_chains()`: Partition top-level chains in a snarl decomposition between GBWT construction jobs.
