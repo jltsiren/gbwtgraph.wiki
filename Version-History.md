@@ -1,18 +1,27 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v1.0 (2023-12-04)
+
 * Faster copying / moving / swapping of GBZ objects.
 * GFA compression/decompression changes:
   * L-line overlap is now written as `0M` instead of `*`.
-* Minimizer index version 8:
-  * Payload is now 128 bits per hit.
-  * Not compatible with earlier versions.
+  * Option to extract GFA without using the node-to-segment translation.
+* Minimizer index version 9:
+  * Payload is now 128 bits per hit (already in version 8).
+  * Parameterized over both key type and value type, allowing the use minimizer indexes without a payload.
+  * Option to provide a set of frequent kmers that should be avoided as minimizers, as in Winnowmap.
+  * Plain kmer indexes can also be used.
+  * Iterator over the kmers in the index.
+  * Compatible with version 8 but not with earlier versions.
 * New graph operations:
   * `subgraph()`: Return a subgraph based on the given GBWT index (faster than using a constructor).
 * New algorithms:
   * `gbwt_construction_jobs()`: Partition a graph into sets of components for parallel GBWT construction.
   * `partition_chains()`: Partition top-level chains in a snarl decomposition between GBWT construction jobs.
-
-## Releases
 
 ### v0.9 (2022-05-13)
 
