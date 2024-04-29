@@ -4,6 +4,10 @@
   * `MetadataBuilder` for generating GBWT metadata.
   * `assing_paths()` and `insert_paths()` for including reference/generic paths in the built GBWT.
   * `ConstructionJobs::contig_names()` for determining contig names for graph components.
+* Subgraph queries similar to [GBZ-base](https://github.com/gbz-base):
+  * Extract a context within a given distance of a reference path offset/interval or a node.
+  * Path-based queries require building a `PathIndex` for the GBZ graph.
+  * The resulting `Subgraph` object can be converted to GFA.
 * Multithreaded path cover algorithms.
 
 ## Releases
