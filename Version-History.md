@@ -9,6 +9,7 @@
   * Path-based queries require building a `PathIndex` for the GBZ graph.
   * The resulting `Subgraph` object can be converted to GFA.
 * Multithreaded path cover algorithms.
+* `path_lcs()` for finding the longest common subsequence of two paths, weighted by sequence length in the nodes.
 
 ## Releases
 
