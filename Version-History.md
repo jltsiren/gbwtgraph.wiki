@@ -10,6 +10,8 @@
   * The resulting `Subgraph` object can be converted to GFA.
 * Multithreaded path cover algorithms.
 * `path_lcs()` for finding the longest common subsequence of two paths, weighted by sequence length in the nodes.
+* Sequence extraction using the `gbz_extract` tool.
+  * The extracted sequences maintain the same order as the corresponding paths in the GBWT.
 
 ## Releases
 
