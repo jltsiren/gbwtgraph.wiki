@@ -1,5 +1,7 @@
 ## Current version
 
+* Bug fixes:
+  * GFA parsing now understands W-lines with with missing (`*`) `SeqStart` / `SeqEnd` fields.
 * Improved support for parallelizing GBWT construction over graph components:
   * `MetadataBuilder` for generating GBWT metadata.
   * `assing_paths()` and `insert_paths()` for including reference/generic paths in the built GBWT.
