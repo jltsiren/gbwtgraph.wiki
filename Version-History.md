@@ -1,5 +1,11 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v1.1 (2025-03-07)
+
 * Bug fixes:
   * GFA parsing now understands W-lines with with missing (`*`) `SeqStart` / `SeqEnd` fields.
 * Improved support for parallelizing GBWT construction over graph components:
@@ -17,8 +23,6 @@
   * The extracted sequences maintain the same order as the corresponding paths in the GBWT.
 * Minimizer index version 10.
   * No actual changes. Version number was incremented due to a breaking change in minimizer payloads used in vg.
-
-## Releases
 
 ### v1.0 (2023-12-04)
 
