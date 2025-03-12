@@ -1,6 +1,8 @@
 ## Current version
 
-* ...
+* Minimizer index serialization is more consistent with other structures.
+  * Failed sanity checks are thrown as exceptions.
+  * I/O error handling depends on the exception settings in the stream.
 
 ## Releases
 
