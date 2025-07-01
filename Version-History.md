@@ -3,6 +3,7 @@
 * Minimizer index serialization is more consistent with other structures.
   * Failed sanity checks are thrown as exceptions.
   * I/O error handling depends on the exception settings in the stream.
+* GBWTGraph deserialization no longer fails when node-to-segment translation contains unused segments at the end.
 
 ## Releases
 
