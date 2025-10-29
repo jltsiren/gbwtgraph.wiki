@@ -4,6 +4,12 @@
   * Failed sanity checks are thrown as exceptions.
   * I/O error handling depends on the exception settings in the stream.
 * GBWTGraph deserialization no longer fails when node-to-segment translation contains unused segments at the end.
+* Minimizer index version 11:
+  * The index is parameterized by key type but not by value type.
+  * Values are now pairs consisting of a `Position` and 0–15 words of payload.
+  * Payload size is a runtime parameter defined when building the index.
+  * Serialization is defined for all minimizer indexes.
+  * `Tags` structure for storing arbitrary key-value pairs.
 
 ## Releases
 
