@@ -1,5 +1,11 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v1.2 (2025-10-30)
+
 * Minimizer index serialization is more consistent with other structures.
   * Failed sanity checks are thrown as exceptions.
   * I/O error handling depends on the exception settings in the stream.
@@ -10,8 +16,6 @@
   * Payload size is a runtime parameter defined when building the index.
   * Serialization is defined for all minimizer indexes.
   * `Tags` structure for storing arbitrary key-value pairs.
-
-## Releases
 
 ### v1.1 (2025-03-07)
 
