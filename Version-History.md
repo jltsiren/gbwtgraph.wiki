@@ -1,6 +1,6 @@
 ## Current version
 
-* ...
+* Path name fields used for identifying haplotypes in `index_haplotypes_with_paths()` are stored as minimizer index tag `PATH_NAME_FIELDS_TAG`.
 
 ## Releases
 
