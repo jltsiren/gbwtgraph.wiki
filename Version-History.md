@@ -1,6 +1,8 @@
 ## Current version
 
 * Path name fields used for identifying haplotypes in `index_haplotypes_with_paths()` are stored as minimizer index tag `PATH_NAME_FIELDS_TAG`.
+* New algorithms:
+  * `gbwt_to_canonical_gfa()`: Optimized version of `handlegraph::algorithms::canonical_gfa()` for `GBWTGraph`.
 
 ## Releases
 
