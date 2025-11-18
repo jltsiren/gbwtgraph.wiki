@@ -1,8 +1,14 @@
 ## Current version
 
+* Requires libcrypto from OpenSSL as a dependency.
 * Path name fields used for identifying haplotypes in `index_haplotypes_with_paths()` are stored as minimizer index tag `PATH_NAME_FIELDS_TAG`.
+* Stable graph name / [pggname](https://github.com/jltsiren/pggname) support:
+  * `GraphName` object for transferring the information between `gbwt::Tags` (in `GBZ` / `MinimizerIndex` / `SequenceSource`), GFA headers, and GAF headers.
+  * `GBZ` construction from most sources (excluding a generic `HandleGraph`) determines this information automatically.
+  * Graph name information will be copied from `GBZ` to `MinimizerIndex` and GFA output when possible.
 * New algorithms:
   * `gbwt_to_canonical_gfa()`: Optimized version of `handlegraph::algorithms::canonical_gfa()` for `GBWTGraph`.
+* Some functions now expect `GBZ` instead of `GBWTGraph`.
 
 ## Releases
 
