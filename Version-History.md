@@ -1,5 +1,11 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v1.3 (2025-11-23)
+
 * Requires libcrypto from OpenSSL as a dependency.
 * Path name fields used for identifying haplotypes in `index_haplotypes_with_paths()` are stored as minimizer index tag `PATH_NAME_FIELDS_TAG`.
 * Stable graph name / [pggname](https://github.com/jltsiren/pggname) support:
@@ -9,8 +15,6 @@
 * New algorithms:
   * `gbwt_to_canonical_gfa()`: Optimized version of `handlegraph::algorithms::canonical_gfa()` for `GBWTGraph`.
 * Some functions now expect `GBZ` instead of `GBWTGraph`.
-
-## Releases
 
 ### v1.2 (2025-10-30)
 
