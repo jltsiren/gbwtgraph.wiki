@@ -1,6 +1,6 @@
 ## Current version
 
-* ...
+* `gfa_to_gbwt()` now supports grammar-compressed walks (see: https://github.com/codialab/sqz).
 
 ## Releases
 
