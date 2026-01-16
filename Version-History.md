@@ -1,6 +1,8 @@
 ## Current version
 
 * `gfa_to_gbwt()` now supports grammar-compressed walks (see: https://github.com/codialab/sqz).
+* Sample name for generic paths is now defined in `GENERIC_PATH_SAMPLE_NAME`.
+  * `REFERENCE_PATH_SAMPLE_NAME` is deprecated.
 * Gradual changes to `PathHandleGraph` interface to expose haplotype paths in addition to reference/generic paths:
   * `get_path_count()` now counts all types of paths.
 
