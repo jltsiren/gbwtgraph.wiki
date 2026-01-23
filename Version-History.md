@@ -6,6 +6,7 @@
   * `store_paths()` / `store_named_paths()`: Refactor to use `assign_paths()` and `insert_paths()`.
 * Gradual changes to `PathHandleGraph` interface to expose haplotype paths in addition to reference/generic paths:
   * `get_path_count()` now counts all types of paths.
+* Replaced `gbwt::view_type` with `std::string_view`.
 
 ## Releases
 
