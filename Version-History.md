@@ -1,6 +1,8 @@
 ## Current version
 
-* `gfa_to_gbwt()` now supports grammar-compressed walks (see: https://github.com/codialab/sqz).
+* `gfa_to_gbwt()` changes:
+  * Support for grammar-compressed walks (see: https://github.com/codialab/sqz).
+  * `SequenceSource` is now `NaiveGraph` that supports the full `HandleGraph` interface.
 * Deprecated functionality:
   * `REFERENCE_PATH_SAMPLE_NAME`: Use `GENERIC_PATH_SAMPLE_NAME` instead.
   * `store_paths()` / `store_named_paths()`: Refactor to use `assign_paths()` and `insert_paths()`.
