@@ -1,13 +1,15 @@
 ## Current version
 
+* `GBZ` version 2 and `GBWTGraph` version 4 with zstd-compressed sequences.
+  * Earlier versions can still be read.
+  * Adds libzstd as a dependency.
 * `gfa_to_gbwt()` changes:
   * Support for grammar-compressed walks (see: https://github.com/codialab/sqz).
   * `SequenceSource` is now `NaiveGraph` that supports the full `HandleGraph` interface.
 * Deprecated functionality:
   * `REFERENCE_PATH_SAMPLE_NAME`: Use `GENERIC_PATH_SAMPLE_NAME` instead.
   * `store_paths()` / `store_named_paths()`: Refactor to use `assign_paths()` and `insert_paths()`.
-* Gradual changes to `PathHandleGraph` interface to expose haplotype paths in addition to reference/generic paths:
-  * `get_path_count()` now counts all types of paths.
+* `PathHandleGraph` interface exposes haplotype paths in addition to reference/generic paths.
 * Replaced `gbwt::view_type` with `std::string_view`.
 
 ## Releases
