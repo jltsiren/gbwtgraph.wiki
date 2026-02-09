@@ -1,5 +1,11 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v1.4 (2026-02-09)
+
 * `GBZ` version 2 and `GBWTGraph` version 4 with zstd-compressed sequences.
   * Earlier versions can still be read.
   * Adds libzstd as a dependency.
@@ -11,8 +17,6 @@
   * `store_paths()` / `store_named_paths()`: Refactor to use `assign_paths()` and `insert_paths()`.
 * `PathHandleGraph` interface exposes haplotype paths in addition to reference/generic paths.
 * Replaced `gbwt::view_type` with `std::string_view`.
-
-## Releases
 
 ### v1.3 (2025-11-23)
 
