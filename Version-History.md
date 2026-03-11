@@ -1,6 +1,8 @@
 ## Current version
 
-* ...
+* New functionality:
+  * Chunking a GBZ graph into weakly connected components with `chunk_graph()`.
+  * Merging disjoint graphs into a single GBZ graph with a merge constructor.
 
 ## Releases
 
