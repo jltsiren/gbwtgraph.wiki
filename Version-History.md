@@ -2,6 +2,7 @@
 
 * `gbwt_to_gfa()` changes:
   * Reference-only mode output generic paths as P-lines (as before) and reference paths as W-lines (new).
+* Option to write GBZ version 1 and GBWTGraph version 3 for compatibility with old tools.
 * New functionality:
   * Chunking a GBZ graph into weakly connected components with `chunk_graph()`.
   * Merging disjoint graphs into a single GBZ graph with a merge constructor.
