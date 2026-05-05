@@ -201,7 +201,3 @@
 * Graph construction from GFA 1.0 with no overlaps/containments and integer segment identifiers.
 * Minimizer index construction from the haplotypes.
 * Requires GBWT v1.0.
-
-## Future work
-
-* Merging graphs (over the same chromosome / multiple chromosomes).
