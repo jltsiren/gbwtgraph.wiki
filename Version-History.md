@@ -7,6 +7,9 @@
 * New functionality:
   * Chunking a GBZ graph into weakly connected components with `chunk_graph()`.
   * Merging disjoint graphs into a single GBZ graph with a merge constructor.
+* New tools:
+  * `gbz_chunk`: Chunk the graph into weakly connected components.
+  * `gbz_find`: Find exact matches of a pattern in haplotype windows.
 * Bug fixes:
   * `index_haplotypes_with_paths()` merges the sets of matching haplotypes from multiple instances of the same minimizer hit.
 
