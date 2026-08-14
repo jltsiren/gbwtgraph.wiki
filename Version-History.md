@@ -1,5 +1,7 @@
 ## Current version
 
+* `GBZ` version 3 using `GBWT` version 6 with zstd-compressed BWT.
+  * Earlier versions can still be read.
 * `gbwt_to_gfa()` changes:
   * Reference-only mode output generic paths as P-lines (as before) and reference paths as W-lines (new).
 * Option to write GBZ version 1 and GBWTGraph version 3 for compatibility with old tools.
