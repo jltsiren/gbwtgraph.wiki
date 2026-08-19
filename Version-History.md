@@ -1,12 +1,19 @@
 ## Current version
 
+* ...
+
+## Releases
+
+### v1.5 (2026-08-19)
+
 * `GBZ` version 3 using `GBWT` version 6 with zstd-compressed BWT.
   * Earlier versions can still be read.
+  * Serialized version is still 2 by default.
+  * Option to write other versions with the `simple_sds_serialize_version(out, version)` member function.
 * `gbwt_to_gfa()` changes:
   * Reference-only mode output generic paths as P-lines (as before) and reference paths as W-lines (new).
-* Option to write GBZ version 1 and GBWTGraph version 3 for compatibility with old tools.
+  * Sequences are normalized to upper case (also applies to other construction options using `NaiveGraph`).
 * `index_haplotypes_with_paths()` now uses an r-index (`gbwt::FastLocate`) for faster haplotype identification.
-* Sequences are normalized to upper case when building GBZ from GFA (as well as in other construction options using `NaiveGraph`).
 * New functionality:
   * Chunking a GBZ graph into weakly connected components with `chunk_graph()`.
   * Merging disjoint graphs into a single GBZ graph with a merge constructor.
@@ -15,8 +22,6 @@
   * `gbz_find`: Find exact matches of a pattern in haplotype windows.
 * Bug fixes:
   * `index_haplotypes_with_paths()` merges the sets of matching haplotypes from multiple instances of the same minimizer hit.
-
-## Releases
 
 ### v1.4 (2026-02-09)
 
