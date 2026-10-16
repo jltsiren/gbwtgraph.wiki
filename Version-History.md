@@ -1,6 +1,7 @@
 ## Current version
 
-* ...
+* New functionality:
+  * `MinimizerIndex::reserve()` for speeding up index construction by providing the expected number of keys in advance.
 
 ## Releases
 
