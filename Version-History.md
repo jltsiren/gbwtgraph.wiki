@@ -2,6 +2,8 @@
 
 * New functionality:
   * `MinimizerIndex::reserve()` for speeding up index construction by providing the expected number of keys in advance.
+* Parallel `GBWTGraph::for_each_handle()` always assigns a thread the next available node id range for better memory locality.
+  * This leads to much faster minimizer index construction on Mac / Clang, where `libomp` dynamic scheduling was too clever for its own good.
 
 ## Releases
 
