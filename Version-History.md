@@ -1,8 +1,16 @@
 ## Current version
 
+* `GBZ` version 4 and `GBWTGraph` version 5 with deduplicated sequences.
+  * Earlier versions can still be read and written.
+  * `GBWTGraph` can no longer be serialized in the old SDSL / libhandlegraph format.
+  * Sequence deduplication must be done before construction (e.g. with `vg dedup`).
+  * Default versions are still `GBZ` version 2 and `GBWTGraph` version 4.
+* `gbwt_to_gfa()` changes:
+  * Option to provide deduplicated external sequences in FASTA format.
+  * If external sequences are provided, node-to-segment translation cannot be created.
 * New functionality:
   * `MinimizerIndex::reserve()` for speeding up index construction by providing the expected number of keys in advance.
-* Parallel `GBWTGraph::for_each_handle()` assigns node id ranges to threads in order for better memory locality.
+* Parallel `GBWTGraph::for_each_handle()` assigns node id ranges to threads in id order for better memory locality.
   * This leads to much faster minimizer index construction on Mac / Clang, where `libomp` dynamic scheduling was too clever for its own good.
 
 ## Releases
